@@ -1,0 +1,24 @@
+# Core
+numpy
+pandas
+
+# Computer Vision
+opencv-python
+ultralytics
+
+# Plotting & Visualization
+matplotlib
+seaborn
+
+# Metrics & Evaluation
+scikit-learn
+
+# Optional utility (used in some CV tools)
+imutils
+
+# For timestamping and scheduling (optional, if used)
+datetime
+
+# If using webcam or video capture backend fixes
+opencv-contrib-python
+
